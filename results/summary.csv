@@ -1,0 +1,11 @@
+check,value
+consensus DEGs,301
+genes kept by each selector,"LASSO 117, SVM-RFE 20, boosting 20, Boruta-like 177"
+core genes (intersection),3
+"core genes' AUC, tumour vs normal (min)",0.929
+"ALL genes with AUC > 0.85, tumour vs normal",246
+mean pairwise Jaccard of bootstrap core sets,0.028
+original core genes found in >= 80% of bootstraps,0
+core genes' survival C-index in tumours (median),0.507
+prognostic-programme genes' C-index (median),0.616
+prognostic genes among consensus DEGs,0
